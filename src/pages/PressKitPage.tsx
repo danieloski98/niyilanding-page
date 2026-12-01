@@ -341,7 +341,7 @@ export default function PressKitPage() {
                   <p className="text-xs text-amber-300 font-sans font-semibold">
                     {activeAlbum.subtitle}
                   </p>
-                  <p className="text-xs text-gray-300 font-sans leading-relaxed line-clamp-2">
+                  <p className="text-xs text-gray-300 font-sans leading-relaxed whitespace-pre-line max-h-28 overflow-y-auto pr-2">
                     {activeAlbum.description}
                   </p>
                 </div>

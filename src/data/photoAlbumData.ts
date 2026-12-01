@@ -13,6 +13,49 @@ export interface PhotoAlbum {
 
 export const PHOTO_ALBUMS: PhotoAlbum[] = [
   {
+    id: "album-kings-birthday-british-residence",
+    title: "King’s Birthday Celebration at the British Residence",
+    subtitle:
+      "Refining connections at the British Residence at the invitation of the British High Commission.",
+    description:
+      "Refining connections at the British Residence at the invitation of the British High Commission.\n\nA pleasure to celebrate the King’s Birthday with the British High Commissioner, to Nigeria, the British Deputy High Commissioner in Lagos and colleagues.",
+    date: "Lagos Engagement",
+    category: "British High Commission",
+    images: [
+      { id: "kb-1", imagePath: "/contents/newimage/kings-birthday/kb1.jpg" },
+      { id: "kb-2", imagePath: "/contents/newimage/kings-birthday/kb2.jpg" },
+      { id: "kb-3", imagePath: "/contents/newimage/kings-birthday/kb3.jpg" },
+      { id: "kb-4", imagePath: "/contents/newimage/kings-birthday/kb4.jpg" },
+      { id: "kb-5", imagePath: "/contents/newimage/kings-birthday/kb5.jpg" },
+      { id: "kb-6", imagePath: "/contents/newimage/kings-birthday/kb6.jpg" },
+      { id: "kb-7", imagePath: "/contents/newimage/kings-birthday/kb7.jpg" },
+      { id: "kb-8", imagePath: "/contents/newimage/kings-birthday/kb8.jpg" },
+    ],
+  },
+  {
+    id: "album-skillup-imo-cohort-4",
+    title: "#SkillUpImo Project Cohort 4 Graduation Ceremony",
+    subtitle:
+      "Goodwill Message at the Historic Graduation of 10,000 Future-Ready Tech Innovators",
+    description:
+      "It was an honor to deliver a goodwill message at the historic graduation of 10,000 future-ready tech innovators (Cohort 4) of the #SkillUpImo Project, catapulting its cumulative impact to an incredible 75,000 empowered Imolites.\n\nOn the invitation of His Excellency, Governor of Imo State, I witnessed firsthand what is truly a national masterclass in transformative governance. By equipping these 10,000 youths with cutting-edge skills in AI, Software Engineering, Cybersecurity, and Data Analytics—alongside individual laptops and specialized toolkits—Imo State is not just curbing unemployment; it is minting globally competitive digital assets.\n\nWhile the continent debates participation in the Fourth Industrial Revolution, Governor Uzodimma is answering with decisive action. Across Nigeria, leaders are looking at the \"Imo Digital Blueprint\" as the national gold standard for human capital development.\n\nSpecial commendation goes to our host, Dr. Chimezie Amadi, Commissioner for Digital Economy & E-Governance, whose operational brilliance and execution excellence continue to turn policy into measurable impact.\n\nIt was a privilege to share this platform alongside distinguished leaders including the Hon. Minister of Communications, Innovation & Digital Economy, the Hon. Minister of Humanitarian Affairs & Poverty Reduction, the Hon. Minister of Industry, Trade & Investment, the Hon. Minister of Budget & National Planning, and Dr. Leo Stan Ekeh (Zinox Group).",
+    date: "Imo State Engagement",
+    category: "Imo State",
+    images: [
+      { id: "skillup-1", imagePath: "/contents/newimage/skillup-imo/skillup1.jpg" },
+      { id: "skillup-2", imagePath: "/contents/newimage/skillup-imo/skillup2.jpg" },
+      { id: "skillup-3", imagePath: "/contents/newimage/skillup-imo/skillup3.jpg" },
+      { id: "skillup-4", imagePath: "/contents/newimage/skillup-imo/skillup4.jpg" },
+      { id: "skillup-5", imagePath: "/contents/newimage/skillup-imo/skillup5.jpg" },
+      { id: "skillup-6", imagePath: "/contents/newimage/skillup-imo/skillup6.jpg" },
+      { id: "skillup-7", imagePath: "/contents/newimage/skillup-imo/skillup7.jpg" },
+      { id: "skillup-8", imagePath: "/contents/newimage/skillup-imo/skillup8.jpg" },
+      { id: "skillup-9", imagePath: "/contents/newimage/skillup-imo/skillup9.jpg" },
+      { id: "skillup-10", imagePath: "/contents/newimage/skillup-imo/skillup10.jpg" },
+      { id: "skillup-11", imagePath: "/contents/newimage/skillup-imo/skillup11.jpg" },
+    ],
+  },
+  {
     id: "album-british-high-commission",
     title: "With the new British High Commissioner, Pete Vowles",
     subtitle:
