@@ -75,6 +75,46 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── SECTION 1B: FEATURED GOODWILL ADDRESS VIDEO SPOTLIGHT ── */}
+      <section className="bg-[#0d1b3e] text-white py-14 md:py-20 border-b border-blue-950">
+        <div className="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
+          <div className="space-y-6 text-center">
+            <div className="inline-flex flex-wrap items-center justify-center gap-3">
+              <span className="text-xs font-sans font-semibold uppercase tracking-[0.2em] text-[#c9a035] border border-[#c9a035]/40 bg-[#c9a035]/10 px-3 py-1 rounded-full">
+                Featured Address • #SkillUpImo
+              </span>
+              <span className="text-xs sm:text-sm font-sans text-gray-300 font-medium">
+                27th November 2026
+              </span>
+            </div>
+
+            <p className="max-w-3xl mx-auto font-serif text-xl sm:text-2xl md:text-[26px] leading-relaxed text-white font-normal">
+              Watch the clip below for excerpts from Adeniyi Odejobi&apos;s
+              goodwill address at 10,000 future-ready tech innovators graduation
+              ceremony of the transformative #SkillUpImo Project🎥👇
+            </p>
+
+            <div className="pt-2 max-w-4xl mx-auto">
+              <div className="rounded-lg overflow-hidden border border-white/15 bg-black shadow-2xl">
+                <video
+                  controls
+                  preload="metadata"
+                  playsInline
+                  width={640}
+                  height={296}
+                  poster="/images/skillup-imo/skillup1.jpg"
+                  className="w-full h-auto aspect-[640/296] block"
+                  aria-label="Excerpts from Adeniyi Odejobi's goodwill address at the SkillUpImo Project graduation ceremony"
+                >
+                  <source src="/contents/imovideo.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── SECTION 2: ABOUT SUMMARY & LARGE MONOGRAM ── */}
       <section className="bg-white py-20 md:py-28 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
