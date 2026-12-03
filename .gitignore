@@ -4,4 +4,4 @@ build/
 
 contents/
 
-.env
+config.bat
